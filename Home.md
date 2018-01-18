@@ -1,4 +1,5 @@
 Welcome to the veff_verk1_vidar wiki!
+
 SP.1
 
 Er opinn uppspretta af kerfi fyrir tölvur.
