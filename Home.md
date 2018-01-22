@@ -47,3 +47,12 @@ F
 
 * uWSGI is a software application sem "miðar  að því að þróa fullt stafla til að byggja upp
   hosting services"
+
+SP. 4
+
+SP. 5
+Það er t.d hraði Http/2 sem er meiri en hraði Http/1.1
+Þegar Http/2 kom þá var hægt að nota margar beiðnir í einu
+Það var einfaldlega hægt að vera fljótari ef notað var Http/2
+
+SP. 6
